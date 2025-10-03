@@ -336,9 +336,3 @@ Understanding time and space complexity allows engineers to design robust, high-
 > "Big-O is not about speed; it is about understanding growth and scalability."
 
 ---
-
-## References
-1. Cormen, Leiserson, Rivest, Stein – *Introduction to Algorithms (CLRS)*  
-2. GeeksforGeeks – [Big-O Notation](https://www.geeksforgeeks.org/big-o-analysis/)  
-3. CPPReference – Algorithm complexities and examples  
-4. Wikipedia – Big-O notation
